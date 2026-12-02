@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.blacktitaniumstudios.enforcementmode",
+      "sha256_cert_fingerprints": [
+        "30:F6:2E:46:7C:C2:9E:C9:FB:80:E2:DA:08:C9:DA:3E:3F:CE:72:F1:8A:0B:54:C5:6B:79:8A:B5:5E:D8:3A:7B"
+      ]
+    }
+  }
+]

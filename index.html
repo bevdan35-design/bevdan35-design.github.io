@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0B0C">
+  <meta name="description" content="Black Titanium Studios. Links to Enforcement Mode and Quire.">
+  <title>Black Titanium Studios</title>
+  <style>
+    @font-face {
+      font-family: "Cormorant Garamond";
+      src: url("fonts/cormorant-garamond-latin-wght-normal.woff2") format("woff2");
+      font-weight: 500 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Cormorant Garamond";
+      src: url("fonts/cormorant-garamond-latin-wght-italic.woff2") format("woff2");
+      font-weight: 500 700;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Karla";
+      src: url("fonts/karla-latin-wght-normal.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --ink: #0B0B0C;
+      --raised: #151517;
+      --hairline: #2A2A2E;
+      --titanium: #C8CAD2;
+      --platinum: #F3EFE6;
+      --gold: #C9A45C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Karla, "Segoe UI", system-ui, sans-serif;
+      background: var(--ink);
+      color: var(--platinum);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 5rem;
+    }
+    .mark { width: 48px; height: 48px; color: var(--gold); margin-bottom: 1.25rem; }
+    h1 {
+      font-family: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2.2rem, 6vw, 3.2rem);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin: 0 0 0.5rem;
+    }
+    .lede { color: var(--titanium); margin: 0 0 2.25rem; }
+    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--raised);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      padding: 1.15rem 1.2rem 1.2rem;
+    }
+    a.card:hover { border-color: var(--gold); }
+    a.card h2 {
+      font-family: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-weight: 600;
+      font-size: 1.55rem;
+      margin: 0 0 0.3rem;
+      color: var(--platinum);
+    }
+    a.card p { margin: 0; color: var(--titanium); }
+    a.card .go { display: inline-block; margin-top: 0.7rem; color: var(--gold); font-weight: 700; font-size: 0.92rem; }
+    footer {
+      margin-top: 3rem;
+      color: var(--titanium);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="11" r="3" fill="currentColor"/>
+      <path d="M32 14v32M18 54h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M22 54v-3M42 54v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M8 24h48" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M14 24v10M50 24v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M6 34c0 7 3.6 12 8 12s8-5 8-12H6z" stroke="currentColor" stroke-width="1.7" fill="currentColor" fill-opacity=".08"/>
+      <path d="M42 34c0 7 3.6 12 8 12s8-5 8-12H42z" stroke="currentColor" stroke-width="1.7" fill="currentColor" fill-opacity=".08"/>
+    </svg>
+    <h1>Black Titanium Studios</h1>
+    <p class="lede">Public pages on this GitHub account.</p>
+    <ul>
+      <li>
+        <a class="card" href="https://bevdan35-design.github.io/enforcement-mode/">
+          <h2>Enforcement Mode</h2>
+          <p>A documentation tool for organizing creative-work evidence. It is not legal advice or legal protection.</p>
+          <span class="go">Open Enforcement Mode</span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://bevdan35-design.github.io/index.html/">
+          <h2>Quire</h2>
+          <p>Private invoice studio.</p>
+          <span class="go">Open Quire</span>
+        </a>
+      </li>
+    </ul>
+    <footer>Black Titanium Studios</footer>
+  </main>
+</body>
+</html>
