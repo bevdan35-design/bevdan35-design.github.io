@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My GitHub Site</title>
+  
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <!-- 2. Configure the Sign-In client -->
+  <div id="g_id_onload"
+       data-client_id="YOUR_GOOGLE_CLIENT_ID"
+       data-callback="handleCredentialResponse"
+       data-auto_prompt="false">
+  </div>
+
+  <!-- 3. Render the button -->
+  <div class="g_id_signin"
+       data-type="standard"
+       data-size="large"
+       data-theme="outline"
+       data-text="sign_in_with"
+       data-shape="rectangular"
+       data-logo_alignment="left">
+  </div>
+
+  <script>
+    // 4. Handle the login response
+    function handleCredentialResponse(response) {
+      // response.credential contains the encoded JWT ID token
+      const payload = JSON.parse(atob(response.credential.split('.')[1]));
+      console.log("Signed in as:", payload.name, payload.email);
+      alert("Welcome, " + payload.name + "!");
+    }
+  </script>
+
+</body>
+</html>
