@@ -11,3 +11,4 @@ It does not replace the project sites:
 - Quire: https://bevdan35-design.github.io/index.html/
 
 `assetlinks.json` lets the Enforcement Mode Android app (package `com.blacktitaniumstudios.enforcementmode`) open as a Trusted Web Activity. It is not a claim of legal protection.
+<meta name='impact-site-verification' value='a029a8bb-95ae-4261-aac0-1d0d3e62258b'>
