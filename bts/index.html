@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Titanium Studios</title>
+<meta name="claude:search" content="Home page for Black Titanium Studios, a studio making books, tools and faith content. Visitors find the books, the Quire invoice maker, Enforcement Mode, AI Made Simple sessions and the studio's social pages. Black and gold luxury look with a crown logo, big buttons and a closing signature.">
+<meta name="description" content="Black Titanium Studios: books, tools and faith-built content. Faith, Family, Innovation, Legacy.">
+<meta property="og:title" content="Black Titanium Studios">
+<meta property="og:description" content="Books, tools and faith-built content. THE JOURNEY CONTINUES.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0D0E10;--bg2:#15171a;--line:#2a2d32;--gray:#8C929A;--ink:#ECEAE4;--gold:#D4A853;--gold2:#E9C77E}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold2)}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,5vw,40px);color:var(--gold)}
+h3{font-size:21px;color:var(--ink)}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,14,16,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
+nav img{width:40px;height:40px;border-radius:50%}
+nav b{font-family:Cinzel,serif;font-size:17px;letter-spacing:.04em;color:var(--gold)}
+nav .links{margin-left:auto;display:flex;gap:18px;font:600 14px Montserrat,sans-serif}
+nav .links a{color:var(--gray);text-decoration:none}
+nav .links a:hover{color:var(--gold)}
+@media(max-width:700px){nav .links{display:none}}
+.hero{position:relative;padding:56px 0 64px;background:radial-gradient(ellipse at 50% 0%,#2a2214 0%,var(--bg) 62%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,7vw,58px);color:var(--ink)}
+.hero h1 span{display:block;color:var(--gold)}
+.hero .tag{font:600 15px Montserrat,sans-serif;color:var(--gold);margin:18px 0 14px}
+.hero p.lead{font-size:18px;color:#c9ccd1;max-width:34em}
+.hero img{width:100%;max-width:440px;justify-self:center;border-radius:50%;box-shadow:0 0 80px rgba(212,168,83,.22)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:12px;font:700 16px Montserrat,sans-serif;text-decoration:none;border:2px solid var(--gold);color:var(--bg);background:var(--gold)}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover{background:rgba(212,168,83,.12)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero img{max-width:260px;order:-1}.hero{padding-top:32px}.btn{width:100%}}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.intro{color:var(--gray);margin:12px 0 30px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:#111317;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card .price{font:700 15px Montserrat,sans-serif;color:var(--gold)}
+.card p{color:#c3c6cb}
+.card .btn{margin-top:auto}
+.card .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.card .row .btn{margin-top:0;flex:1 1 140px}
+.soon{border-style:dashed}
+.badge{align-self:flex-start;font:700 12px Montserrat,sans-serif;padding:4px 10px;border-radius:999px;background:rgba(212,168,83,.15);color:var(--gold2);border:1px solid rgba(212,168,83,.45)}
+.badge.next{background:transparent;color:var(--gray);border-color:var(--line)}
+.order{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font:600 14px Montserrat,sans-serif;color:var(--gray);list-style:none;padding:0}
+.order a{color:var(--gray);text-decoration:none}.order a:hover{color:var(--gold)}
+.soon .price{color:var(--gray)}
+.claude{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.claude blockquote{margin:0;font:700 clamp(24px,4vw,34px)/1.2 Cinzel,serif;color:var(--gold);border-left:3px solid var(--gold);padding-left:20px}
+.claude p{color:#c3c6cb;margin-top:12px}
+.claude small{display:block;color:var(--gray);margin-top:16px;font-size:13px}
+@media(max-width:760px){.claude{grid-template-columns:minmax(0,1fr)}}
+.social{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.social a{display:flex;flex-direction:column;justify-content:center;min-height:76px;padding:14px 20px;border:1px solid var(--line);border-radius:14px;background:#111317;text-decoration:none;color:var(--ink);font:700 17px Montserrat,sans-serif}
+.social a span{font:400 14px Inter,sans-serif;color:var(--gray)}
+.social a:hover{border-color:var(--gold)}
+.table{margin-top:28px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:#111317}
+.table h3{color:var(--gold)}
+.table p{color:#c3c6cb;margin-top:6px}
+footer{padding:64px 0 90px;text-align:center}
+footer .sig{font:700 clamp(26px,5vw,40px)/1.1 Cinzel,serif;color:var(--gold);letter-spacing:.06em}
+footer .pillars{font:600 15px Montserrat,sans-serif;color:var(--ink);margin-top:14px}
+footer .motto{color:var(--gray);font-size:14px;margin-top:10px}
+footer .copy{color:var(--gray);font-size:13px;margin-top:26px}
+.mark{position:fixed;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;opacity:.9;box-shadow:0 0 18px rgba(0,0,0,.6);z-index:6}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <img src="logo.jpg" alt="">
+  <b>Black Titanium Studios</b>
+  <div class="links"><a href="#books">Books</a><a href="#tools">Tools</a><a href="#help">Services</a><a href="#follow">Follow</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Black Titanium<span>Studios</span></h1>
+    <p class="tag">Faith • Family • Innovation • Legacy</p>
+    <p class="lead">Books, films, podcasts and AI tools rooted in faith and family, made in Los Angeles to help everyday people build something that lasts.</p>
+    <div class="cta">
+      <a class="btn" href="#books">Read the books</a>
+      <a class="btn ghost" href="#tools">See the tools</a>
+    </div>
+    <ul class="order"><li><a href="#books">1 Books</a></li><li><a href="#tools">2 Tools</a></li><li><a href="#help">3 Services and faith</a></li><li><a href="#follow">4 Follow</a></li></ul>
+  </div>
+  <img src="logo.jpg" alt="Black Titanium Studios crown and globe logo">
+</div></header>
+
+<section id="books"><div class="wrap">
+  <h2>Books and series</h2>
+  <p class="intro">True stories, family wisdom and faith for every generation.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>God, ai &amp; Me</h3>
+      <p class="price">My 7-Day Experiment with ai · Kindle $4.99</p>
+      <p>A true story of faith meeting technology: seven days of putting ai to work in real life, with God first and technology second.</p>
+      <div class="row">
+        <a class="btn" href="https://www.amazon.com/dp/B0HSLB5WRM">Kindle</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HSLHYRNZ">Paperback</a>
+      </div>
+    </article>
+    <article class="card soon">
+      <span class="badge next">Coming soon</span>
+      <h3>The Wisdom That Got Us to the Deluxe Apartment in the Sky</h3>
+      <p class="price">An Old Melanated Way Book · Coming soon</p>
+      <p>Family sayings from Main &amp; 41st, told the way Mama, Danny and Clyde said them. Funny, wise and real.</p>
+    </article>
+    <article class="card soon">
+      <span class="badge next">In production</span>
+      <h3>Generations of Faith</h3>
+      <p class="price">Bible lessons and journals for kids, teens and families</p>
+      <p>Walk through the Bible in order, starting in Genesis, with a lesson and journal for every age in the house.</p>
+    </article>
+    <article class="card soon">
+      <span class="badge next">Episodes on our socials</span>
+      <h3>The Kingdoms</h3>
+      <p class="price">Bible, history and symbolism</p>
+      <p>A study series on the kingdoms of Scripture and history and what they mean for us today. New episodes post on Facebook, YouTube, Instagram and TikTok.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="tools" class="alt"><div class="wrap">
+  <h2>Tools</h2>
+  <p class="intro">Simple tools for creators and small businesses. Pay once, no monthly bill.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>Quire</h3>
+      <p class="price">$32 one time</p>
+      <p>Make clean, professional invoices right from your phone.</p>
+      <a class="btn" href="https://titaniumstudio3.gumroad.com/l/xpcibz">Get Quire</a>
+    </article>
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>Quire Pro</h3>
+      <p class="price">$49 one time</p>
+      <p>Everything in Quire plus your logo, the Gold Seal look and a signature pad.</p>
+      <a class="btn" href="https://titaniumstudio3.gumroad.com/l/hgpbh">Get Quire Pro</a>
+    </article>
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>Enforcement Mode</h3>
+      <p class="price">$10 launch price · first search free</p>
+      <p>Look for copies of your book, song, video or art, keep an evidence log and draft a takedown request.</p>
+      <div class="row">
+        <a class="btn" href="https://bevdan35-design.github.io/enforcement-mode/">Try it free</a>
+        <a class="btn ghost" href="https://titaniumstudio3.gumroad.com/l/ffastv">Unlock $10</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>Draftwright Prompt Kit</h3>
+      <p class="price">$12 one time</p>
+      <p>Nine copy-and-fill ai helpers for drafting websites, software and graphics in the ai you already use.</p>
+      <a class="btn" href="https://titaniumstudio3.gumroad.com/l/draftwright">Get Draftwright</a>
+    </article>
+  </div>
+</div></section>
+
+<section id="help"><div class="wrap">
+  <h2>Services and faith</h2>
+  <p class="intro">One-on-one ai help, and a weekly table for the Word.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="badge">Live</span>
+      <h3>AI Made Simple</h3>
+      <p class="price">$49 a session · free for seniors</p>
+      <p>One-on-one help for you or your business. Learn to use ai in plain talk, then we set it up together. If it doesn't save you time, you don't pay.</p>
+      <a class="btn" href="sms:+13239491737">Text Dee: 323-949-1737</a>
+    </article>
+    <article class="card">
+      <span class="badge">Weekly</span>
+      <h3>Open Table</h3>
+      <p class="price">Bible study · Nothing off the table</p>
+      <p>Real questions, real Scripture, real talk. Find Open Table Bible Fellowship on Facebook.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap claude">
+  <blockquote>God first.<br>Technology second.</blockquote>
+  <div>
+    <h3>My AI partner: Claude</h3>
+    <p>I build Black Titanium Studios with help from Claude, an AI assistant. Claude helps me write, plan, design and build, from my books to the tools on this page. The vision and the faith are mine. The help makes it move faster.</p>
+    <p>That's the whole idea behind God, ai &amp; Me: use the tools, keep God first.</p>
+    <small>Claude is made by Anthropic. Black Titanium Studios is independent and not affiliated with or endorsed by Anthropic.</small>
+  </div>
+</div></section>
+
+<section id="follow"><div class="wrap">
+  <h2>Follow the journey</h2>
+  <p class="intro">New reels, shorts and stories every week.</p>
+  <div class="social">
+    <a href="https://www.facebook.com/profile.php?id=122128719435539227">Facebook<span>Black Titanium Studios</span></a>
+    <a href="https://www.youtube.com/@bts32359">YouTube<span>@bts32359</span></a>
+    <a href="https://www.instagram.com/black.titanium.studios/">Instagram<span>@black.titanium.studios</span></a>
+    <a href="https://www.tiktok.com/@btstudios323">TikTok<span>@btstudios323</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="sig">THE JOURNEY CONTINUES.</div>
+  <div class="pillars">Faith • Family • Innovation • Legacy</div>
+  <div class="motto">Creating Purpose. Building Generational Wealth.</div>
+  <div class="copy">© 2026 Black Titanium Studios · Los Angeles, California</div>
+</div></footer>
+
+<img class="mark" src="logo.jpg" alt="">
+</body>
+</html>
