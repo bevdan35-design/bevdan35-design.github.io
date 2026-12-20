@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio-ai.css">
+<link rel="stylesheet" href="command.css">
 <style>
 :root{color-scheme:dark;--bg:#0D0E10;--bg2:#15171a;--line:#2a2d32;--gray:#8C929A;--ink:#ECEAE4;--gold:#D4A853;--gold2:#E9C77E}
 *{box-sizing:border-box;min-width:0}
@@ -89,7 +91,7 @@ footer .copy{color:var(--gray);font-size:13px;margin-top:26px}
 <nav><div class="wrap">
   <img src="logo.jpg" alt="">
   <b>Black Titanium Studios</b>
-  <div class="links"><a href="#books">Books</a><a href="#dino">Dino Books</a><a href="#tools">Tools</a><a href="#help">Services</a><a href="#follow">Follow</a></div>
+  <div class="links"><a href="#studio">Studio</a><a href="#books">Books</a><a href="#dino">Dino Books</a><a href="#tools">Tools</a><a href="#help">Services</a><a href="#follow">Follow</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -105,6 +107,30 @@ footer .copy{color:var(--gray);font-size:13px;margin-top:26px}
   </div>
   <img src="logo.jpg" alt="Black Titanium Studios crown and globe logo">
 </div></header>
+
+<section id="studio" aria-labelledby="studio-h"><div class="wrap">
+  <div class="cc-top">
+    <div>
+      <h2 id="studio-h">Studio command center</h2>
+      <p class="intro">Your invoices, evidence vault and AI helper at a glance. Read from this browser only. Nothing here is uploaded.</p>
+    </div>
+    <span id="cc-ai-slot"></span>
+  </div>
+  <form id="cc-form" class="cc-search" role="search">
+    <label for="cc-search">Search everything</label>
+    <input id="cc-search" type="search" autocomplete="off" placeholder="Search invoices, clients, vault files, fingerprints…">
+    <button class="btn" type="submit">Search</button>
+  </form>
+  <p id="cc-count" aria-live="polite"></p>
+  <ul id="cc-results"></ul>
+  <div class="cc-grid">
+    <article id="cc-quire" class="cc-card" aria-label="Quire invoices status"></article>
+    <article id="cc-vault" class="cc-card" aria-label="Evidence vault status"></article>
+    <article id="cc-ai" class="cc-card" aria-label="Studio AI status"></article>
+  </div>
+  <p id="cc-stamp"></p>
+  <p class="cc-note">Enforcement Mode is an organizing tool, not legal advice.</p>
+</div></section>
 
 <section id="books"><div class="wrap">
   <h2>Books and series</h2>
@@ -254,5 +280,7 @@ footer .copy{color:var(--gray);font-size:13px;margin-top:26px}
 </div></footer>
 
 <img class="mark" src="logo.jpg" alt="">
+<script src="studio-ai.js"></script>
+<script src="command.js"></script>
 </body>
 </html>
