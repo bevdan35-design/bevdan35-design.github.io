@@ -338,7 +338,7 @@
       window.StudioAI.configure({
         app: 'Black Titanium Studios',
         cloudAllowed: cloudAllowed,
-        cloudLockedText: 'Own-key AI comes with Quire Pro or the $10 Enforcement Mode unlock. The free on-device AI and built-in rules work for everyone.',
+        cloudLockedText: 'Own-key AI comes with Quire Pro or the $9.03 Enforcement Mode unlock. The free on-device AI and built-in rules work for everyone.',
         onChange: paintCards
       });
       var slot = $('cc-ai-slot');
